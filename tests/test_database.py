@@ -37,6 +37,10 @@ class DatabaseTest(unittest.TestCase):
         self.assertEqual(tables, [("torrents",)])
         self.assertEqual([(c[1], c[2]) for c in columns], COLUMNS)
 
+    def test_lookup_by_imdb_id_uses_the_index(self):
+        plan = self.con.execute("EXPLAIN QUERY PLAN SELECT * FROM torrents WHERE imdb_id = 'tt0114709'").fetchall()
+        self.assertIn("idx_torrents_imdb", plan[0][3])
+
     def test_row_count(self):
         self.assertGreaterEqual(len(self.rows), MIN_ROWS)
 

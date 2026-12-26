@@ -1,81 +1,77 @@
 <div align="center">
 
+<img src="assets/logo.svg" alt="Dalia logo" width="140">
+
 # Dalia
 
-**An Italian torrent hash index in a single SQLite file.**
+An Italian torrent hash index in a single SQLite file.
 
 [![Validate](https://github.com/muntalgk/Dalia/actions/workflows/validate.yml/badge.svg)](https://github.com/muntalgk/Dalia/actions/workflows/validate.yml)
-[![Last update](https://img.shields.io/github/last-commit/muntalgk/Dalia?label=last%20update)](https://github.com/muntalgk/Dalia/commits/main)
-![SQLite](https://img.shields.io/badge/format-SQLite-003B57?logo=sqlite&logoColor=white)
-
-[Quick start](#quick-start) · [Schema](#schema) · [Examples](#examples) · [Tests](#tests)
+[![Last update](https://img.shields.io/github/last-commit/muntalgk/Dalia?label=last%20update&color=A32A4E)](https://github.com/muntalgk/Dalia/commits/main)
 
 </div>
 
----
+Dalia links IMDb ids to the Italian releases of movies and series. Look up a title by its id and you
+get the hash, name and size of each release.
 
-Dalia maps IMDb ids to releases with Italian in their name: more than **130,000 torrents** across
-**23,000 movies and series**. It contains metadata only: no media, no `.torrent` files.
+It currently holds more than 130,000 torrents for over 23,000 titles, and is updated daily when there
+is new data.
 
-- **One file, one table.** No server and no setup: anything that reads SQLite can use it.
-- **Indexed by IMDb id.** Finding every release of a title is immediate.
-- **Updated daily** when there is new data, and tested on every change.
+## Getting started
 
-## Quick start
+Download the database and query it with any SQLite client:
 
 ```sh
 curl -LO https://raw.githubusercontent.com/muntalgk/Dalia/main/torrents.db
 sqlite3 torrents.db "SELECT name, size_bytes FROM torrents WHERE imdb_id = 'tt0114709';"
 ```
 
-## Schema
-
-Table `torrents`. Every column is filled on every row.
-
-| Column | Type | Description |
-|---|---|---|
-| `infohash` | `TEXT` | Torrent infohash: 40 lowercase hex characters, unique |
-| `imdb_id` | `TEXT` | IMDb id of the movie or series, indexed |
-| `name` | `TEXT` | Release name |
-| `size_bytes` | `INTEGER` | Total size in bytes |
-
-## Examples
-
-<details open>
-<summary><b>SQL</b>: 1080p releases of a title, largest first</summary>
-
-```sql
-SELECT infohash, name, round(size_bytes / 1e9, 1) AS gb
-FROM torrents
-WHERE imdb_id = 'tt0114709' AND name LIKE '%1080p%'
-ORDER BY size_bytes DESC;
-```
-
-</details>
-
-<details>
-<summary><b>Python</b>: look up a title</summary>
+Or from Python, with nothing to install:
 
 ```python
 import sqlite3
 
 con = sqlite3.connect("torrents.db")
-query = "SELECT infohash, name FROM torrents WHERE imdb_id = ?"
+query = "SELECT infohash, name FROM torrents WHERE imdb_id = ? ORDER BY size_bytes DESC"
 for infohash, name in con.execute(query, ("tt0114709",)):
     print(infohash, name)
 ```
 
-</details>
+The IMDb id is the `tt…` part of a title's address on imdb.com.
+
+## Data
+
+There is one table, `torrents`, and every column is always filled in.
+
+| Column | Type | Description |
+|---|---|---|
+| `infohash` | `TEXT` | Torrent infohash, 40 lowercase hex characters, unique |
+| `imdb_id` | `TEXT` | IMDb id of the movie or series, indexed |
+| `name` | `TEXT` | Release name |
+| `size_bytes` | `INTEGER` | Total size in bytes |
+
+Some things to know before using it:
+
+- Series are listed under the id of the show, not of the single episode. Season and episode are in the
+  release name.
+- "Italian" is based on the release name. A few releases may only have Italian subtitles.
+- A hash in the index says nothing about seeders or availability.
+- The repository holds metadata only, no media and no `.torrent` files.
 
 ## Tests
 
-The tests need only Python 3:
+Every change to the repository, data updates included, is tested on GitHub. To run the tests locally
+you only need Python 3:
 
 ```sh
 python3 -m unittest discover -s tests -v
 ```
 
-| File | Checks |
-|---|---|
-| `test_database.py` | File integrity, schema, hashes, ids, names and sizes |
-| `test_imdb.py` | Ids exist in the [IMDb dataset](https://datasets.imdbws.com/), which it downloads |
+- `test_database.py` checks the file itself: integrity, schema, index, and the format of every row.
+- `test_imdb.py` compares the data with the [IMDb dataset](https://datasets.imdbws.com/): ids must
+  exist and belong to a movie or a series, and the year in a movie's release name must match.
+
+## Reporting a mistake
+
+If a release is under the wrong title, [open an issue](https://github.com/muntalgk/Dalia/issues) with
+its infohash and the correct IMDb id.

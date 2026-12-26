@@ -19,7 +19,7 @@ jobs:
       - run: python3 -m unittest discover -s tests -p test_database.py -v
 
   imdb:
-    name: IMDb ids
+    name: IMDb
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
