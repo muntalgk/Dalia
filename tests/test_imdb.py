@@ -10,6 +10,7 @@ DB = Path(__file__).resolve().parent.parent / "torrents.db"
 DATASET = "https://datasets.imdbws.com/title.basics.tsv.gz"
 MOVIES = {"movie", "tvMovie", "video"}
 TITLES = MOVIES | {"tvSeries", "tvMiniSeries", "tvSpecial", "short", "tvShort"}
+SINGLE_WORKS = MOVIES | {"tvSpecial", "short", "tvShort", "tvEpisode"}
 YEAR = re.compile(r"\(((?:19|20)\d\d)\)")
 
 # IMDb merges, removes and reclassifies titles over time, so a few mismatches are tolerated.
@@ -39,12 +40,13 @@ class ImdbTest(unittest.TestCase):
         self.assertFew([r for r in self.rows if r[0] not in self.titles], len(self.rows))
 
     def test_ids_are_movies_or_series(self):
+        """Only specials without a number on IMDb may be under the id of an episode."""
         known = [r for r in self.rows if r[0] in self.titles]
         self.assertFew([r for r in known if self.titles[r[0]][0] not in TITLES], len(known))
 
-    def test_movies_have_no_season_or_episode(self):
-        movies = [r for r in self.rows if self.titles.get(r[0], (None,))[0] in MOVIES]
-        self.assertFew([r for r in movies if r[2] is not None or r[3] is not None], len(movies))
+    def test_single_works_have_no_season_or_episode(self):
+        works = [r for r in self.rows if self.titles.get(r[0], (None,))[0] in SINGLE_WORKS]
+        self.assertEqual([r for r in works if r[2] is not None or r[3] is not None], [])
 
     def test_movie_years_match(self):
         """The only year in brackets in a movie's name is within one year of its IMDb year."""

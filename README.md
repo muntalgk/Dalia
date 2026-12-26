@@ -59,13 +59,15 @@ There is one table, `torrents`. Only the last three columns can be empty.
 | `imdb_id` | `TEXT` | IMDb id of the movie or series, indexed |
 | `name` | `TEXT` | Release name |
 | `size_bytes` | `INTEGER` | Total size in bytes |
-| `season` | `INTEGER` | Season, 0 for specials |
+| `season` | `INTEGER` | Season |
 | `episode` | `INTEGER` | Episode, or the first one of a range |
 | `episode_end` | `INTEGER` | Last episode of a range |
 
 Some things to know before using it:
 
 - Series are listed under the id of the show, not of the single episode.
+- Specials follow IMDb: under the show when IMDb gives them a number, such as *Sherlock* 4x00, and under
+  their own id when it does not, such as `tt2779318`.
 - `season` is empty for movies, for packs of several seasons and when it is not known. A season without
   an episode is usually a whole season, sometimes a part of it.
 - "Italian" is based on the release name. A few releases may only have Italian subtitles.
@@ -83,7 +85,7 @@ python3 -m unittest discover -s tests -v
 
 - `test_database.py` checks the file itself: integrity, schema, index, and every row.
 - `test_imdb.py` compares the data with the [IMDb dataset](https://datasets.imdbws.com/): ids must
-  exist and belong to a movie or a series, and the year in a movie's release name must match.
+  exist and belong to a movie, a series or a special, and the year in a movie's release name must match.
 
 ## Reporting a mistake
 
