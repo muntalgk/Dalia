@@ -5,7 +5,8 @@ import unittest
 from pathlib import Path
 
 DB = Path(__file__).resolve().parent.parent / "torrents.db"
-COLUMNS = [("infohash", "TEXT"), ("imdb_id", "TEXT"), ("name", "TEXT"), ("size_bytes", "INTEGER")]
+COLUMNS = [("infohash", "TEXT"), ("imdb_id", "TEXT"), ("name", "TEXT"), ("size_bytes", "INTEGER"),
+           ("season", "INTEGER"), ("episode", "INTEGER"), ("episode_end", "INTEGER")]
 MIN_ROWS = 100_000
 MAX_SIZE = 2 * 10**12
 
@@ -19,7 +20,7 @@ class DatabaseTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.con = sqlite3.connect(f"{DB.as_uri()}?mode=ro", uri=True)
-        cls.rows = cls.con.execute("SELECT infohash, imdb_id, name, size_bytes FROM torrents").fetchall()
+        cls.rows = cls.con.execute("SELECT * FROM torrents").fetchall()
 
     @classmethod
     def tearDownClass(cls):
@@ -61,6 +62,12 @@ class DatabaseTest(unittest.TestCase):
 
     def test_sizes_are_plausible(self):
         self.assertNone([r for r in self.rows if not isinstance(r[3], int) or not 0 < r[3] <= MAX_SIZE])
+
+    def test_seasons_and_episodes_are_numbers(self):
+        self.assertNone([r for r in self.rows if any(n is not None and (not isinstance(n, int) or n < 0) for n in r[4:])])
+
+    def test_episode_ranges_are_ordered(self):
+        self.assertNone([r for r in self.rows if r[6] is not None and (r[5] is None or r[6] < r[5])])
 
 
 if __name__ == "__main__":
