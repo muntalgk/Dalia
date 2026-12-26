@@ -16,7 +16,7 @@ An Italian torrent hash index in a single SQLite file.
 Dalia links IMDb ids to the Italian releases of movies and series. Look up a title by its id and you
 get the hash, name and size of each release, with season and episode for series.
 
-It currently holds more than 130,000 torrents for over 23,000 titles, and is updated daily when there
+It currently holds more than 130,000 torrents for over 23,000 titles, and is updated every 6 hours when there
 is new data.
 
 ## Getting started
