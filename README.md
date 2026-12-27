@@ -74,6 +74,26 @@ Some things to know before using it:
 - A hash in the index says nothing about seeders or availability.
 - The repository holds metadata only, no media and no `.torrent` files.
 
+## Credits
+
+Dalia only puts together what others have shared and catalogued. Thanks to the people behind these
+sources, and to those who made the releases:
+
+<!-- credits: written by the export -->
+| Source | Releases |
+|---|---:|
+| 1337x | 72,337 |
+| [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40,851 |
+| [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 13,730 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,735 |
+| The Pirate Bay | 4,138 |
+| RuTracker | 630 |
+| **Total** | **137,421** |
+<!-- /credits -->
+
+Each release is counted once, under the source it was taken from, although it may be on several.
+The table is updated with the database.
+
 ## Tests
 
 Every change to the repository, data updates included, is tested on GitHub. To run the tests locally
