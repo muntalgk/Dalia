@@ -82,13 +82,13 @@ sources, and to those who made the releases:
 <!-- credits: written by the export -->
 | Source | Releases |
 |---|---:|
-| 1337x | 82,823 |
+| 1337x | 83,092 |
 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40,837 |
 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 10,980 |
 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,735 |
-| The Pirate Bay | 3,879 |
-| RuTracker | 1,005 |
-| **Total** | **145,259** |
+| The Pirate Bay | 3,889 |
+| RuTracker | 1,353 |
+| **Total** | **145,886** |
 <!-- /credits -->
 
 Each release is counted once, under the source it was taken from, although it may be on several.
