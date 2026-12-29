@@ -16,7 +16,7 @@ Un indice di hash torrent italiani in un solo file SQLite.
 Dalia collega gli id IMDb alle release italiane di film e serie. Cerchi un titolo con il suo id e
 ottieni hash, nome e dimensione di ogni release, con stagione ed episodio per le serie.
 
-Al momento contiene più di 174.000 torrent per oltre 26.000 titoli, e si aggiorna ogni 6 ore quando
+Al momento contiene più di 178.000 torrent per oltre 26.000 titoli, e si aggiorna ogni 6 ore quando
 ci sono dati nuovi.
 
 ## Per iniziare
@@ -83,13 +83,14 @@ fonti, e a chi ha fatto le release:
 <!-- credits: written by the export -->
 | Fonte | Release | Fonte | Release | Fonte | Release |
 |---|---:|---|---:|---|---:|
-| 1337x | 89.529 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40.825 | The Pirate Bay | 9.085 |
-| IlCorsaroNero | 8.119 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 8.098 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.676 |
-| RuTracker | 3.114 | RARBG | 2.893 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2.053 |
-| TorrentGalaxy | 1.843 | StremThru | 1.235 | MagnetDL | 1.194 |
-| TorBox | 322 | Altre (15) | 197 | **Totale** | **174.183** |
+| 1337x | 90.911 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40.728 | The Pirate Bay | 9.175 |
+| IlCorsaroNero | 8.623 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 7.443 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.435 |
+| StremThru | 3.142 | RuTracker | 3.123 | RARBG | 2.942 |
+| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2.021 | TorrentGalaxy | 1.973 | MagnetDL | 1.214 |
+| TorBox | 929 | EXT | 302 | TheRARBG | 138 |
+| SolidTorrents | 101 | Altre (12) | 201 | **Totale** | **178.401** |
 
-Altre: EXT, TheRARBG, SolidTorrents, TorrentDownload, Knaben, LimeTorrents, Comet, Bitsearch, KickassTorrents, BT4G, TorrentProject, Torrentz2, GloTorrents, SkyTorrents, UIndex.
+Altre: TorrentDownload, Comet, LimeTorrents, Knaben, Bitsearch, Torrentz2, BT4G, KickassTorrents, SkyTorrents, GloTorrents, TorrentProject, UIndex.
 <!-- /credits -->
 
 Ogni release è contata una volta sola, sotto la fonte da cui è stata presa, anche se può
