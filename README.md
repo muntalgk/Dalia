@@ -16,7 +16,7 @@ An Italian torrent hash index in a single SQLite file.
 Dalia links IMDb ids to the Italian releases of movies and series. Look up a title by its id and you
 get the hash, name and size of each release, with season and episode for series.
 
-It currently holds more than 178,000 torrents for over 26,000 titles, and is updated every 6 hours when there
+It currently holds more than 188,000 torrents for over 26,000 titles, and is updated every 6 hours when there
 is new data.
 
 ## Getting started
@@ -82,14 +82,15 @@ sources, and to those who made the releases:
 <!-- credits: written by the export -->
 | Source | Releases | Source | Releases | Source | Releases |
 |---|---:|---|---:|---|---:|
-| 1337x | 90,911 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40,728 | The Pirate Bay | 9,175 |
-| IlCorsaroNero | 8,623 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 7,443 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,435 |
-| StremThru | 3,142 | RuTracker | 3,123 | RARBG | 2,942 |
-| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,021 | TorrentGalaxy | 1,973 | MagnetDL | 1,214 |
-| TorBox | 929 | EXT | 302 | TheRARBG | 138 |
-| SolidTorrents | 101 | Others (12) | 201 | **Total** | **178,401** |
+| 1337x | 92,793 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40,007 | IlCorsaroNero | 9,415 |
+| The Pirate Bay | 9,060 | StremThru | 6,919 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 6,421 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,307 | RuTracker | 3,113 | LimeTorrents | 3,108 |
+| RARBG | 2,940 | TorrentGalaxy | 2,080 | TorBox | 2,032 |
+| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,022 | MagnetDL | 1,323 | EXT | 754 |
+| SolidTorrents | 409 | TheRARBG | 306 | TorrentDownload | 136 |
+| Comet | 112 | Others (9) | 262 | **Total** | **188,519** |
 
-Others: TorrentDownload, Comet, LimeTorrents, Knaben, Bitsearch, Torrentz2, BT4G, KickassTorrents, SkyTorrents, GloTorrents, TorrentProject, UIndex.
+Others: Knaben, Bitsearch, Torrentz2, BT4G, SkyTorrents, GloTorrents, UIndex, KickassTorrents, TorrentProject.
 <!-- /credits -->
 
 Each release is counted once, under the source it was taken from, although it may be on several.
