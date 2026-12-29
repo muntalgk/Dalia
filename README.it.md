@@ -83,19 +83,19 @@ fonti, e a chi ha fatto le release:
 <!-- credits: written by the export -->
 | Fonte | Release |
 |---|---:|
-| 1337x | 88.021 |
+| 1337x | 88.514 |
 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40.837 |
 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 10.980 |
-| The Pirate Bay | 8.115 |
+| The Pirate Bay | 8.917 |
+| IlCorsaroNero | 5.739 |
 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.735 |
-| IlCorsaroNero | 4.203 |
-| RuTracker | 2.713 |
-| RARBG | 2.071 |
+| RuTracker | 2.960 |
+| RARBG | 2.583 |
+| TorrentGalaxy | 1.309 |
 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 1.302 |
-| MagnetDL | 1.105 |
-| TorrentGalaxy | 794 |
+| MagnetDL | 1.148 |
 | KickassTorrents | 3 |
-| **Totale** | **165.879** |
+| **Totale** | **170.027** |
 <!-- /credits -->
 
 Ogni release è contata una volta sola, sotto la fonte da cui è stata presa, anche se può
