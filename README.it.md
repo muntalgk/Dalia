@@ -83,19 +83,31 @@ fonti, e a chi ha fatto le release:
 <!-- credits: written by the export -->
 | Fonte | Release |
 |---|---:|
-| 1337x | 88.515 |
-| [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40.837 |
-| [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 10.980 |
-| The Pirate Bay | 8.923 |
-| IlCorsaroNero | 5.739 |
-| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.735 |
-| RuTracker | 2.960 |
-| RARBG | 2.583 |
-| TorrentGalaxy | 1.309 |
-| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 1.302 |
-| MagnetDL | 1.148 |
+| 1337x | 89.078 |
+| [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40.838 |
+| The Pirate Bay | 9.053 |
+| [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 8.192 |
+| IlCorsaroNero | 7.315 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.784 |
+| RuTracker | 3.093 |
+| RARBG | 2.800 |
+| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2.053 |
+| TorrentGalaxy | 1.642 |
+| MagnetDL | 1.160 |
+| StremThru | 408 |
+| TorBox | 62 |
+| EXT | 16 |
+| Knaben | 6 |
+| TheRARBG | 5 |
+| Bitsearch | 4 |
 | KickassTorrents | 3 |
-| **Totale** | **170.034** |
+| solidtorrents | 3 |
+| torrentproject | 2 |
+| bt4g | 1 |
+| Comet | 1 |
+| limetorrents | 1 |
+| uindex | 1 |
+| **Totale** | **171.521** |
 <!-- /credits -->
 
 Ogni release è contata una volta sola, sotto la fonte da cui è stata presa, anche se può
