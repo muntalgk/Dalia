@@ -80,33 +80,15 @@ Dalia only puts together what others have shared and catalogued. Thanks to the p
 sources, and to those who made the releases:
 
 <!-- credits: written by the export -->
-| Source | Releases |
-|---|---:|
-| 1337x | 89,078 |
-| [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40,838 |
-| The Pirate Bay | 9,053 |
-| [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 8,192 |
-| IlCorsaroNero | 7,315 |
-| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,784 |
-| RuTracker | 3,093 |
-| RARBG | 2,800 |
-| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,053 |
-| TorrentGalaxy | 1,642 |
-| MagnetDL | 1,160 |
-| StremThru | 408 |
-| TorBox | 62 |
-| EXT | 16 |
-| Knaben | 6 |
-| TheRARBG | 5 |
-| Bitsearch | 4 |
-| KickassTorrents | 3 |
-| solidtorrents | 3 |
-| torrentproject | 2 |
-| bt4g | 1 |
-| Comet | 1 |
-| limetorrents | 1 |
-| uindex | 1 |
-| **Total** | **171,521** |
+| Source | Releases | Source | Releases | Source | Releases |
+|---|---:|---|---:|---|---:|
+| 1337x | 89,200 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40,838 | The Pirate Bay | 9,090 |
+| [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 8,185 | IlCorsaroNero | 7,811 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,784 |
+| RuTracker | 3,109 | RARBG | 2,835 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,060 |
+| TorrentGalaxy | 1,745 | MagnetDL | 1,179 | StremThru | 983 |
+| TorBox | 211 | Others (15) | 138 | **Total** | **173,168** |
+
+Others: EXT, TheRARBG, SolidTorrents, TorrentDownload, Knaben, Bitsearch, Comet, KickassTorrents, LimeTorrents, BT4G, TorrentProject, Torrentz2, GloTorrents, SkyTorrents, UIndex.
 <!-- /credits -->
 
 Each release is counted once, under the source it was taken from, although it may be on several.
