@@ -16,7 +16,7 @@ An Italian torrent hash index in a single SQLite file.
 Dalia links IMDb ids to the Italian releases of movies and series. Look up a title by its id and you
 get the hash, name and size of each release, with season and episode for series.
 
-It currently holds more than 198,000 torrents for over 26,000 titles, and is updated every 6 hours when there
+It currently holds more than 197,000 torrents for over 26,000 titles, and is updated every 6 hours when there
 is new data.
 
 ## Getting started
@@ -82,13 +82,13 @@ sources, and to those who made the releases:
 <!-- credits: written by the export -->
 | Source | Releases | Source | Releases | Source | Releases |
 |---|---:|---|---:|---|---:|
-| 1337x | 93,629 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,898 | StremThru | 10,250 |
-| IlCorsaroNero | 10,159 | The Pirate Bay | 9,141 | LimeTorrents | 6,363 |
-| [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 5,480 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,296 | RuTracker | 3,136 |
-| TorBox | 3,098 | RARBG | 2,991 | TorrentGalaxy | 2,239 |
-| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,047 | MagnetDL | 1,340 | EXT | 1,122 |
+| 1337x | 93,623 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,900 | StremThru | 10,206 |
+| IlCorsaroNero | 10,155 | The Pirate Bay | 9,134 | LimeTorrents | 6,208 |
+| [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 5,480 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,297 | RuTracker | 3,136 |
+| TorBox | 3,072 | RARBG | 2,991 | TorrentGalaxy | 2,239 |
+| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,047 | MagnetDL | 1,339 | EXT | 1,119 |
 | SolidTorrents | 650 | TheRARBG | 398 | [Comet](https://github.com/g0ldyy/comet) | 171 |
-| TorrentDownload | 171 | Others (11) | 441 | **Total** | **198,020** |
+| TorrentDownload | 168 | Others (11) | 439 | **Total** | **197,772** |
 
 Others: Knaben, Bitsearch, SkyTorrents, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, TorrentProject, EZTV, YTS.
 <!-- /credits -->
