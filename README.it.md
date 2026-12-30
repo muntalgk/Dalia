@@ -85,7 +85,7 @@ fonti, e a chi ha fatto le release:
 |---|---:|---|---:|---|---:|
 | 1337x | 93.629 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39.898 | StremThru | 10.250 |
 | IlCorsaroNero | 10.159 | The Pirate Bay | 9.141 | LimeTorrents | 6.363 |
-| [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 5.481 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.295 | RuTracker | 3.136 |
+| [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 5.480 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.296 | RuTracker | 3.136 |
 | TorBox | 3.098 | RARBG | 2.991 | TorrentGalaxy | 2.239 |
 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2.047 | MagnetDL | 1.340 | EXT | 1.122 |
 | SolidTorrents | 650 | TheRARBG | 398 | [Comet](https://github.com/g0ldyy/comet) | 171 |
