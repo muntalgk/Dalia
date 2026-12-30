@@ -16,7 +16,7 @@ An Italian torrent hash index in a single SQLite file.
 Dalia links IMDb ids to the Italian releases of movies and series. Look up a title by its id and you
 get the hash, name and size of each release, with season and episode for series.
 
-It currently holds more than 204,000 torrents for over 26,000 titles, and is updated every 6 hours when there
+It currently holds more than 206,000 torrents for over 27,000 titles, and is updated every 6 hours when there
 is new data.
 
 ## Getting started
@@ -82,16 +82,16 @@ sources, and to those who made the releases:
 <!-- credits: written by the export -->
 | Source | Releases | Source | Releases | Source | Releases |
 |---|---:|---|---:|---|---:|
-| 1337x | 93,970 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,817 | StremThru | 14,353 |
-| IlCorsaroNero | 10,615 | The Pirate Bay | 9,150 | LimeTorrents | 7,242 |
-| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,315 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4,973 | TorBox | 3,847 |
-| RuTracker | 3,205 | RARBG | 3,036 | TorrentGalaxy | 2,344 |
-| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,081 | EXT | 1,409 | MagnetDL | 1,361 |
-| SolidTorrents | 717 | TheRARBG | 430 | [Comet](https://github.com/g0ldyy/comet) | 191 |
-| Knaben | 187 | TorrentDownload | 181 | Others (11) | 397 |
-| **Total** | **204,821** |  |  |  |  |
+| 1337x | 94,402 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,817 | StremThru | 14,625 |
+| IlCorsaroNero | 10,760 | The Pirate Bay | 9,177 | LimeTorrents | 7,351 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,318 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4,954 | TorBox | 3,962 |
+| RuTracker | 3,211 | RARBG | 3,046 | TorrentGalaxy | 2,390 |
+| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,081 | EXT | 1,449 | MagnetDL | 1,365 |
+| SolidTorrents | 723 | TheRARBG | 447 | Knaben | 206 |
+| [Comet](https://github.com/g0ldyy/comet) | 191 | TorrentDownload | 184 | SkyTorrents | 104 |
+| Others (10) | 305 | **Total** | **206,068** |  |  |
 
-Others: SkyTorrents, Bitsearch, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, Peerflix, TorrentProject, YTS, EZTV.
+Others: Bitsearch, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, Peerflix, TorrentProject, YTS, EZTV.
 <!-- /credits -->
 
 Each release is counted once, under the source it was taken from, although it may be on several.
