@@ -16,7 +16,7 @@ An Italian torrent hash index in a single SQLite file.
 Dalia links IMDb ids to the Italian releases of movies and series. Look up a title by its id and you
 get the hash, name and size of each release, with season and episode for series.
 
-It currently holds more than 197,000 torrents for over 26,000 titles, and is updated every 6 hours when there
+It currently holds more than 202,000 torrents for over 26,000 titles, and is updated every 6 hours when there
 is new data.
 
 ## Getting started
@@ -82,15 +82,16 @@ sources, and to those who made the releases:
 <!-- credits: written by the export -->
 | Source | Releases | Source | Releases | Source | Releases |
 |---|---:|---|---:|---|---:|
-| 1337x | 93,623 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,900 | StremThru | 10,206 |
-| IlCorsaroNero | 10,155 | The Pirate Bay | 9,134 | LimeTorrents | 6,208 |
-| [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 5,480 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,297 | RuTracker | 3,136 |
-| TorBox | 3,072 | RARBG | 2,991 | TorrentGalaxy | 2,239 |
-| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,047 | MagnetDL | 1,339 | EXT | 1,119 |
-| SolidTorrents | 650 | TheRARBG | 398 | [Comet](https://github.com/g0ldyy/comet) | 171 |
-| TorrentDownload | 168 | Others (11) | 439 | **Total** | **197,772** |
+| 1337x | 93,916 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,818 | StremThru | 12,210 |
+| IlCorsaroNero | 10,587 | The Pirate Bay | 9,135 | LimeTorrents | 7,167 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,296 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 5,237 | TorBox | 3,527 |
+| RuTracker | 3,197 | RARBG | 3,034 | TorrentGalaxy | 2,334 |
+| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,070 | MagnetDL | 1,360 | EXT | 1,280 |
+| SolidTorrents | 704 | TheRARBG | 419 | [Comet](https://github.com/g0ldyy/comet) | 181 |
+| TorrentDownload | 172 | Knaben | 132 | Others (10) | 380 |
+| **Total** | **202,156** |  |  |  |  |
 
-Others: Knaben, Bitsearch, SkyTorrents, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, TorrentProject, EZTV, YTS.
+Others: SkyTorrents, Bitsearch, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, TorrentProject, YTS, EZTV.
 <!-- /credits -->
 
 Each release is counted once, under the source it was taken from, although it may be on several.
