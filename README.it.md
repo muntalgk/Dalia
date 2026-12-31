@@ -16,7 +16,7 @@ Un indice di hash torrent italiani in un solo file SQLite.
 Dalia collega gli id IMDb alle release italiane di film e serie. Cerchi un titolo con il suo id e
 ottieni hash, nome e dimensione di ogni release, con stagione ed episodio per le serie.
 
-Al momento contiene più di 208.000 torrent per oltre 27.000 titoli, e si aggiorna ogni 6 ore quando
+Al momento contiene più di 209.000 torrent per oltre 27.000 titoli, e si aggiorna ogni 6 ore quando
 ci sono dati nuovi.
 
 ## Per iniziare
@@ -83,14 +83,14 @@ fonti, e a chi ha fatto le release:
 <!-- credits: written by the export -->
 | Fonte | Release | Fonte | Release | Fonte | Release |
 |---|---:|---|---:|---|---:|
-| 1337x | 95.328 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39.637 | StremThru | 14.738 |
-| IlCorsaroNero | 10.836 | The Pirate Bay | 9.366 | LimeTorrents | 8.695 |
-| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.272 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4.935 | TorBox | 4.013 |
-| RuTracker | 3.216 | RARBG | 3.087 | TorrentGalaxy | 2.404 |
+| 1337x | 95.419 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39.637 | StremThru | 14.744 |
+| IlCorsaroNero | 10.836 | The Pirate Bay | 9.453 | LimeTorrents | 8.705 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.274 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4.933 | TorBox | 4.018 |
+| RuTracker | 3.216 | RARBG | 3.087 | TorrentGalaxy | 2.402 |
 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2.071 | EXT | 1.463 | MagnetDL | 1.364 |
-| SolidTorrents | 725 | TheRARBG | 453 | [Comet](https://github.com/g0ldyy/comet) | 247 |
-| Knaben | 206 | TorrentDownload | 186 | SkyTorrents | 106 |
-| Altre (10) | 305 | **Totale** | **208.653** |  |  |
+| [Nyaa](https://nyaa.si) | 972 | SolidTorrents | 725 | TheRARBG | 453 |
+| [Comet](https://github.com/g0ldyy/comet) | 248 | Knaben | 206 | TorrentDownload | 186 |
+| SkyTorrents | 106 | Altre (10) | 305 | **Totale** | **209.823** |
 
 Altre: Bitsearch, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, Peerflix, TorrentProject, YTS, EZTV.
 <!-- /credits -->
