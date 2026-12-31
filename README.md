@@ -82,14 +82,14 @@ sources, and to those who made the releases:
 <!-- credits: written by the export -->
 | Source | Releases | Source | Releases | Source | Releases |
 |---|---:|---|---:|---|---:|
-| 1337x | 94,740 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,817 | StremThru | 14,720 |
-| IlCorsaroNero | 10,811 | The Pirate Bay | 9,276 | LimeTorrents | 8,711 |
-| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,319 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4,951 | TorBox | 4,005 |
-| RuTracker | 3,215 | RARBG | 3,061 | TorrentGalaxy | 2,400 |
-| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,084 | EXT | 1,457 | MagnetDL | 1,365 |
-| SolidTorrents | 725 | TheRARBG | 454 | [Comet](https://github.com/g0ldyy/comet) | 247 |
+| 1337x | 95,328 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,637 | StremThru | 14,738 |
+| IlCorsaroNero | 10,836 | The Pirate Bay | 9,366 | LimeTorrents | 8,695 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,272 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4,935 | TorBox | 4,013 |
+| RuTracker | 3,216 | RARBG | 3,087 | TorrentGalaxy | 2,404 |
+| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,071 | EXT | 1,463 | MagnetDL | 1,364 |
+| SolidTorrents | 725 | TheRARBG | 453 | [Comet](https://github.com/g0ldyy/comet) | 247 |
 | Knaben | 206 | TorrentDownload | 186 | SkyTorrents | 106 |
-| Others (10) | 305 | **Total** | **208,161** |  |  |
+| Others (10) | 305 | **Total** | **208,653** |  |  |
 
 Others: Bitsearch, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, Peerflix, TorrentProject, YTS, EZTV.
 <!-- /credits -->
