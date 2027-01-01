@@ -82,14 +82,14 @@ sources, and to those who made the releases:
 <!-- credits: written by the export -->
 | Source | Releases | Source | Releases | Source | Releases |
 |---|---:|---|---:|---|---:|
-| 1337x | 96,047 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,636 | StremThru | 14,836 |
-| LimeTorrents | 12,378 | IlCorsaroNero | 10,954 | The Pirate Bay | 9,585 |
+| 1337x | 96,120 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,636 | StremThru | 14,836 |
+| LimeTorrents | 12,378 | IlCorsaroNero | 10,954 | The Pirate Bay | 9,597 |
 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,280 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4,927 | TorBox | 4,049 |
 | RuTracker | 3,232 | RARBG | 3,103 | [Nyaa](https://nyaa.si) | 2,771 |
 | TorrentGalaxy | 2,425 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,072 | EXT | 1,478 |
 | MagnetDL | 1,370 | SolidTorrents | 727 | TheRARBG | 457 |
 | [Comet](https://github.com/g0ldyy/comet) | 249 | Knaben | 211 | TorrentDownload | 188 |
-| SkyTorrents | 107 | Others (10) | 305 | **Total** | **216,387** |
+| SkyTorrents | 107 | Others (10) | 305 | **Total** | **216,472** |
 
 Others: Bitsearch, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, Peerflix, TorrentProject, YTS, EZTV.
 <!-- /credits -->
