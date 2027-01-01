@@ -83,14 +83,14 @@ fonti, e a chi ha fatto le release:
 <!-- credits: written by the export -->
 | Fonte | Release | Fonte | Release | Fonte | Release |
 |---|---:|---|---:|---|---:|
-| 1337x | 96.016 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39.636 | StremThru | 14.836 |
-| LimeTorrents | 12.378 | IlCorsaroNero | 10.954 | The Pirate Bay | 9.566 |
-| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.281 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4.926 | TorBox | 4.049 |
+| 1337x | 96.047 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39.636 | StremThru | 14.836 |
+| LimeTorrents | 12.378 | IlCorsaroNero | 10.954 | The Pirate Bay | 9.585 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.280 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4.927 | TorBox | 4.049 |
 | RuTracker | 3.232 | RARBG | 3.103 | [Nyaa](https://nyaa.si) | 2.771 |
 | TorrentGalaxy | 2.425 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2.072 | EXT | 1.478 |
 | MagnetDL | 1.370 | SolidTorrents | 727 | TheRARBG | 457 |
 | [Comet](https://github.com/g0ldyy/comet) | 249 | Knaben | 211 | TorrentDownload | 188 |
-| SkyTorrents | 107 | Altre (10) | 305 | **Totale** | **216.337** |
+| SkyTorrents | 107 | Altre (10) | 305 | **Totale** | **216.387** |
 
 Altre: Bitsearch, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, Peerflix, TorrentProject, YTS, EZTV.
 <!-- /credits -->
