@@ -16,7 +16,7 @@ An Italian torrent hash index in a single SQLite file.
 Dalia links IMDb ids to the Italian releases of movies and series. Look up a title by its id and you
 get the hash, name and size of each release, with season and episode for series.
 
-It currently holds more than 213,000 torrents for over 28,000 titles, and is updated every 6 hours when there
+It currently holds more than 214,000 torrents for over 28,000 titles, and is updated every 6 hours when there
 is new data.
 
 ## Getting started
@@ -82,14 +82,14 @@ sources, and to those who made the releases:
 <!-- credits: written by the export -->
 | Source | Releases | Source | Releases | Source | Releases |
 |---|---:|---|---:|---|---:|
-| 1337x | 95,763 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,637 | StremThru | 14,832 |
-| LimeTorrents | 11,324 | IlCorsaroNero | 10,949 | The Pirate Bay | 9,592 |
-| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,274 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4,931 | TorBox | 4,045 |
-| RuTracker | 3,232 | RARBG | 3,103 | TorrentGalaxy | 2,423 |
-| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,072 | EXT | 1,477 | MagnetDL | 1,370 |
-| [Nyaa](https://nyaa.si) | 972 | SolidTorrents | 725 | TheRARBG | 457 |
+| 1337x | 95,902 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,637 | StremThru | 14,836 |
+| LimeTorrents | 12,075 | IlCorsaroNero | 10,954 | The Pirate Bay | 9,580 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,281 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4,926 | TorBox | 4,049 |
+| RuTracker | 3,232 | RARBG | 3,103 | TorrentGalaxy | 2,425 |
+| [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,072 | EXT | 1,478 | MagnetDL | 1,370 |
+| [Nyaa](https://nyaa.si) | 972 | SolidTorrents | 727 | TheRARBG | 457 |
 | [Comet](https://github.com/g0ldyy/comet) | 249 | Knaben | 211 | TorrentDownload | 188 |
-| SkyTorrents | 107 | Others (10) | 305 | **Total** | **213,238** |
+| SkyTorrents | 107 | Others (10) | 305 | **Total** | **214,136** |
 
 Others: Bitsearch, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, Peerflix, TorrentProject, YTS, EZTV.
 <!-- /credits -->
