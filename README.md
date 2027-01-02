@@ -16,7 +16,7 @@ An Italian torrent hash index in a single SQLite file.
 Dalia links IMDb ids to the Italian releases of movies and series. Look up a title by its id and you
 get the hash, name and size of each release, with season and episode for series.
 
-It currently holds more than 213,000 torrents for over 28,000 titles, and is updated every 6 hours when there
+It currently holds more than 214,000 torrents for over 28,000 titles, and is updated every 6 hours when there
 is new data.
 
 ## Getting started
@@ -82,14 +82,14 @@ sources, and to those who made the releases:
 <!-- credits: written by the export -->
 | Source | Releases | Source | Releases | Source | Releases |
 |---|---:|---|---:|---|---:|
-| 1337x | 95,174 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,364 | StremThru | 14,642 |
-| LimeTorrents | 12,090 | IlCorsaroNero | 10,937 | The Pirate Bay | 9,011 |
+| 1337x | 95,267 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,364 | StremThru | 14,642 |
+| LimeTorrents | 12,090 | IlCorsaroNero | 10,937 | The Pirate Bay | 9,044 |
 | [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,276 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4,920 | TorBox | 3,914 |
 | RuTracker | 3,226 | RARBG | 3,103 | [Nyaa](https://nyaa.si) | 2,770 |
 | TorrentGalaxy | 2,424 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,069 | EXT | 1,477 |
 | MagnetDL | 1,367 | SolidTorrents | 725 | TheRARBG | 457 |
 | [Comet](https://github.com/g0ldyy/comet) | 249 | Knaben | 209 | TorrentDownload | 174 |
-| SkyTorrents | 107 | Others (10) | 296 | **Total** | **213,981** |
+| SkyTorrents | 107 | Others (10) | 296 | **Total** | **214,107** |
 
 Others: Bitsearch, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, Peerflix, TorrentProject, YTS, EZTV.
 <!-- /credits -->
