@@ -83,16 +83,16 @@ fonti, e a chi ha fatto le release:
 <!-- credits: written by the export -->
 | Fonte | Release | Fonte | Release | Fonte | Release |
 |---|---:|---|---:|---|---:|
-| 1337x | 97.828 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40.346 | StremThru | 15.588 |
-| LimeTorrents | 12.811 | IlCorsaroNero | 12.374 | The Pirate Bay | 9.556 |
-| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.311 | TorBox | 4.807 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4.710 |
-| RuTracker | 4.527 | RARBG | 3.810 | [Nyaa](https://nyaa.si) | 2.778 |
+| 1337x | 97.826 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40.346 | StremThru | 15.588 |
+| LimeTorrents | 12.805 | IlCorsaroNero | 12.374 | The Pirate Bay | 9.553 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.311 | TorBox | 4.804 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4.710 |
+| RuTracker | 4.527 | RARBG | 3.809 | [Nyaa](https://nyaa.si) | 2.778 |
 | TorrentGalaxy | 2.750 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2.098 | EXT | 1.561 |
 | MagnetDL | 1.426 | SolidTorrents | 775 | TheRARBG | 617 |
 | TorrentDownload | 502 | Bitmagnet | 454 | BT4G | 242 |
 | Knaben | 237 | [Comet](https://github.com/g0ldyy/comet) | 231 | MediaFusion | 149 |
 | SkyTorrents | 118 | Bitsearch | 106 | Altre (9) | 184 |
-| **Totale** | **225.896** |  |  |  |  |
+| **Totale** | **225.881** |  |  |  |  |
 
 Altre: Torrentz2, UIndex, EZTV, GloTorrents, KickassTorrents, Peerflix, YTS, TorrentProject, Zilean.
 <!-- /credits -->
