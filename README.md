@@ -16,7 +16,7 @@ An Italian torrent hash index in a single SQLite file.
 Dalia links IMDb ids to the Italian releases of movies and series. Look up a title by its id and you
 get the hash, name and size of each release, with season and episode for series.
 
-It currently holds more than 215,000 torrents for over 28,000 titles, and is updated every 6 hours when there
+It currently holds more than 225,000 torrents for over 30,000 titles, and is updated every 6 hours when there
 is new data.
 
 ## Getting started
@@ -82,16 +82,18 @@ sources, and to those who made the releases:
 <!-- credits: written by the export -->
 | Source | Releases | Source | Releases | Source | Releases |
 |---|---:|---|---:|---|---:|
-| 1337x | 95,351 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39,360 | StremThru | 14,728 |
-| LimeTorrents | 12,365 | IlCorsaroNero | 11,076 | The Pirate Bay | 9,062 |
-| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,277 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4,904 | TorBox | 3,974 |
-| RuTracker | 3,275 | RARBG | 3,209 | [Nyaa](https://nyaa.si) | 2,770 |
-| TorrentGalaxy | 2,466 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,069 | EXT | 1,491 |
-| MagnetDL | 1,372 | SolidTorrents | 725 | TheRARBG | 465 |
-| [Comet](https://github.com/g0ldyy/comet) | 277 | Knaben | 208 | TorrentDownload | 178 |
-| SkyTorrents | 108 | Others (12) | 313 | **Total** | **215,023** |
+| 1337x | 97,828 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 40,346 | StremThru | 15,588 |
+| LimeTorrents | 12,811 | IlCorsaroNero | 12,374 | The Pirate Bay | 9,556 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5,311 | TorBox | 4,807 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4,710 |
+| RuTracker | 4,527 | RARBG | 3,810 | [Nyaa](https://nyaa.si) | 2,778 |
+| TorrentGalaxy | 2,750 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2,098 | EXT | 1,561 |
+| MagnetDL | 1,426 | SolidTorrents | 775 | TheRARBG | 617 |
+| TorrentDownload | 502 | Bitmagnet | 454 | BT4G | 242 |
+| Knaben | 237 | [Comet](https://github.com/g0ldyy/comet) | 231 | MediaFusion | 149 |
+| SkyTorrents | 118 | Bitsearch | 106 | Others (9) | 184 |
+| **Total** | **225,896** |  |  |  |  |
 
-Others: Bitsearch, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, Bitmagnet, MediaFusion, Peerflix, TorrentProject, YTS, EZTV.
+Others: Torrentz2, UIndex, EZTV, GloTorrents, KickassTorrents, Peerflix, YTS, TorrentProject, Zilean.
 <!-- /credits -->
 
 Each release is counted once, under the source it was taken from, although it may be on several.
