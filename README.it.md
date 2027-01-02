@@ -16,7 +16,7 @@ Un indice di hash torrent italiani in un solo file SQLite.
 Dalia collega gli id IMDb alle release italiane di film e serie. Cerchi un titolo con il suo id e
 ottieni hash, nome e dimensione di ogni release, con stagione ed episodio per le serie.
 
-Al momento contiene più di 216.000 torrent per oltre 28.000 titoli, e si aggiorna ogni 6 ore quando
+Al momento contiene più di 213.000 torrent per oltre 28.000 titoli, e si aggiorna ogni 6 ore quando
 ci sono dati nuovi.
 
 ## Per iniziare
@@ -83,14 +83,14 @@ fonti, e a chi ha fatto le release:
 <!-- credits: written by the export -->
 | Fonte | Release | Fonte | Release | Fonte | Release |
 |---|---:|---|---:|---|---:|
-| 1337x | 96.120 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39.636 | StremThru | 14.836 |
-| LimeTorrents | 12.378 | IlCorsaroNero | 10.954 | The Pirate Bay | 9.597 |
-| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.280 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4.927 | TorBox | 4.049 |
-| RuTracker | 3.232 | RARBG | 3.103 | [Nyaa](https://nyaa.si) | 2.771 |
-| TorrentGalaxy | 2.425 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2.072 | EXT | 1.478 |
-| MagnetDL | 1.370 | SolidTorrents | 727 | TheRARBG | 457 |
-| [Comet](https://github.com/g0ldyy/comet) | 249 | Knaben | 211 | TorrentDownload | 188 |
-| SkyTorrents | 107 | Altre (10) | 305 | **Totale** | **216.472** |
+| 1337x | 95.174 | [TNT Village](https://github.com/edoardopigaiani/tntvillage-release-dump) | 39.364 | StremThru | 14.642 |
+| LimeTorrents | 12.090 | IlCorsaroNero | 10.937 | The Pirate Bay | 9.011 |
+| [Debrid Media Manager](https://github.com/debridmediamanager/hashlists) | 5.276 | [Il Corsaro Viola](https://icvdb.stremio-italia.eu) | 4.920 | TorBox | 3.914 |
+| RuTracker | 3.226 | RARBG | 3.103 | [Nyaa](https://nyaa.si) | 2.770 |
+| TorrentGalaxy | 2.424 | [Torrents-CSV](https://codeberg.org/heretic/torrents-csv-data) | 2.069 | EXT | 1.477 |
+| MagnetDL | 1.367 | SolidTorrents | 725 | TheRARBG | 457 |
+| [Comet](https://github.com/g0ldyy/comet) | 249 | Knaben | 209 | TorrentDownload | 174 |
+| SkyTorrents | 107 | Altre (10) | 296 | **Totale** | **213.981** |
 
 Altre: Bitsearch, Torrentz2, BT4G, UIndex, GloTorrents, KickassTorrents, Peerflix, TorrentProject, YTS, EZTV.
 <!-- /credits -->
